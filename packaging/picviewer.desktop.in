@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=picviewer
+GenericName=Minimal Universal Viewer & Whiteboard
+Comment=极简原生多格式查看器（图片 / STL / 3MF / PDF / Markdown / 文本 / 标注 / 白板）
+Exec=@EXEC_PATH@ %F
+Icon=picviewer
+Terminal=false
+Categories=Graphics;Viewer;Office;Utility;
+StartupWMClass=picviewer
+MimeType=image/png;image/jpeg;image/webp;image/gif;image/svg+xml;image/bmp;image/tiff;image/x-icon;image/vnd.microsoft.icon;image/x-tga;image/avif;model/stl;application/sla;model/x.stl-ascii;model/x.stl-binary;model/3mf;application/vnd.ms-package.3dmanufacturing-3dmodel+xml;application/pdf;text/markdown;text/x-markdown;text/plain;

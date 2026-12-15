@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="model/3mf">
+    <comment>3D Manufacturing Format</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.3mf" weight="80"/>
+  </mime-type>
+  <mime-type type="model/stl">
+    <comment>STL 3D Model</comment>
+    <glob pattern="*.stl" weight="80"/>
+  </mime-type>
+</mime-info>

@@ -1,0 +1,9 @@
+build/
+tests/artifacts/
+tests/fixtures/
+.vscode/
+.idea/
+*.user
+*.autosave
+*~
+.DS_Store
